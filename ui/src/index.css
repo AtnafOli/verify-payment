@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 150 25% 97%;
+    --foreground: 150 15% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 150 15% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 15% 12%;
+    --primary: 152 76% 36%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 150 20% 93%;
+    --secondary-foreground: 150 15% 12%;
+    --muted: 150 20% 93%;
+    --muted-foreground: 150 10% 42%;
+    --accent: 168 70% 48%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --success: 152 76% 36%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --border: 150 20% 88%;
+    --input: 150 20% 88%;
+    --ring: 152 76% 36%;
+    --radius: 0.75rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 150 20% 8%;
+    --foreground: 150 10% 95%;
+    --card: 150 18% 11%;
+    --card-foreground: 150 10% 95%;
+    --popover: 150 18% 11%;
+    --popover-foreground: 150 10% 95%;
+    --primary: 152 76% 46%;
+    --primary-foreground: 150 20% 8%;
+    --secondary: 150 15% 16%;
+    --secondary-foreground: 150 10% 95%;
+    --muted: 150 15% 16%;
+    --muted-foreground: 150 8% 62%;
+    --accent: 168 70% 52%;
+    --accent-foreground: 150 20% 8%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 150 10% 95%;
+    --success: 152 76% 46%;
+    --success-foreground: 150 20% 8%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 150 20% 8%;
+    --border: 150 15% 22%;
+    --input: 150 15% 22%;
+    --ring: 152 76% 46%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: linear-gradient(135deg, hsl(152 76% 36%) 0%, hsl(168 70% 48%) 100%);
+  }
+  
+  .gradient-subtle {
+    background: linear-gradient(180deg, hsl(150 25% 97%) 0%, hsl(150 20% 93%) 100%);
+  }
+  
+  .shadow-elegant {
+    box-shadow: 0 10px 40px -10px hsl(152 76% 36% / 0.2);
+  }
+  
+  .shadow-glow {
+    box-shadow: 0 0 30px hsl(152 76% 36% / 0.15);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
